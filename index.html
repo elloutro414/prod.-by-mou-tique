@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7W — Type Beats & Instrumentales</title>
+<meta name="description" content="7W — prods, type beats et instrumentales par mou$tique. Écoute, filtre et contacte pour acheter.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#/accueil" class="logo">7<span class="w">W</span></a>
+    <nav class="main-nav">
+      <a href="#/accueil" data-route="accueil">Accueil</a>
+      <a href="#/prods" data-route="prods">Les prods</a>
+      <a href="#/contact" data-route="contact">Contact</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="mobile-nav">
+  <a href="#/accueil" data-route="accueil">Accueil</a>
+  <a href="#/prods" data-route="prods">Les prods</a>
+  <a href="#/contact" data-route="contact">Contact</a>
+</nav>
+
+<main>
+
+  <!-- ============ ACCUEIL ============ -->
+  <section class="view" id="view-accueil">
+    <div class="hero wrap">
+      <span class="eyebrow">Prod. by mou$tique · 7W</span>
+      <h1>DES <span class="accent">PRODS</span><br><span class="outline">SANS</span> ÉQUIVOQUE</h1>
+      <p class="lede">Type beats et instrumentales originales. Écoute en direct sur le site, contacte-moi si t'as des thunes et des rêves.</p>
+      <div class="hero-actions">
+        <a href="#/prods" class="btn btn-fill">Écouter les prods</a>
+        <a href="https://www.youtube.com/playlist?list=PLAs6xf35Kois" target="_blank" rel="noopener" class="btn btn-ghost">Chaîne YouTube ↗</a>
+      </div>
+    </div>
+
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>TYPE BEAT</span><span class="hot">FREE FOR NON PROFIT</span><span>7W</span>
+        <span>TYPE BEAT</span><span class="hot">CREDIT ME OR I'LL BITE</span><span>7W</span>
+        <span>TYPE BEAT</span><span class="hot">FREE FOR NON PROFIT</span><span>7W</span>
+        <span>TYPE BEAT</span><span class="hot">CREDIT ME OR I'LL BITE</span><span>7W</span>
+      </div>
+    </div>
+
+    <section class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <span class="eyebrow">À la une</span>
+          <h2>Dernières prods</h2>
+        </div>
+      </div>
+      <div class="wheel-wrap reveal">
+        <div class="wheel" id="featured-wheel"></div>
+        <div class="wheel-nav">
+          <button class="prev" aria-label="Précédent">←</button>
+          <button class="next" aria-label="Suivant">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap reveal">
+      <div class="hairline"></div>
+      <div style="display:flex; justify-content:space-between; align-items:center; padding-block:2rem; flex-wrap:wrap; gap:1rem;">
+        <p class="lede" style="margin:0;">Toutes les prods sont dispo en écoute gratuite. Usage commercial ou licence exclusive → contact direct.</p>
+        <a href="#/contact" class="btn btn-ghost">Me contacter</a>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============ LES PRODS ============ -->
+  <section class="view" id="view-prods">
+    <div class="wrap">
+      <div class="section-head reveal" style="margin-top:2.5rem;">
+        <div>
+          <span class="eyebrow">Catalogue</span>
+          <h2>Les prods</h2>
+        </div>
+      </div>
+
+      <div class="filters reveal">
+        <input type="search" id="search-input" placeholder="Chercher un titre, un artiste, un mood...">
+      </div>
+      <div class="filters reveal" id="tag-filters"></div>
+
+      <div class="tracklist" id="tracklist"></div>
+
+      <p class="form-note" style="margin-top:1.5rem;">*Gratuit en usage non-commercial avec crédit obligatoire ("Prod. by mou$tique"). Usage commercial ou licence exclusive : contacte-moi.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="view" id="view-contact">
+    <div class="wrap">
+      <div class="section-head reveal" style="margin-top:2.5rem;">
+        <div>
+          <span class="eyebrow">Get in touch</span>
+          <h2>Contact</h2>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form reveal" id="contact-form" action="https://formsubmit.co/cohandidriss1234@gmail.com" method="POST">
+          <input type="text" name="_honey" class="honeypot" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="hidden" name="_subject" value="Nouveau message depuis 7W.com">
+
+          <div class="field">
+            <label for="f-name">Nom</label>
+            <input id="f-name" name="Nom" type="text" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="Email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="f-msg">Message</label>
+            <textarea id="f-msg" name="Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-fill" style="align-self:flex-start;">Envoyer</button>
+          <p class="form-note">Formulaire protégé anti-spam. Réponse sous quelques jours.</p>
+        </form>
+
+        <div class="social-block reveal">
+          <a href="https://instagram.com/idrss_cnd" target="_blank" rel="noopener">Instagram — @idrss_cnd</a>
+          <a href="https://www.youtube.com/playlist?list=PLAs6xf35Kois" target="_blank" rel="noopener">YouTube — 7W</a>
+          <p class="form-note" style="margin-top:1rem;">Pour un achat, précise le titre du beat et la licence souhaitée (MP3 / WAV / Trackout / Exclusive).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENTIONS LEGALES ============ -->
+  <section class="view legal-page" id="view-mentions-legales">
+    <div class="wrap" style="max-width:900px; padding-top:2.5rem;">
+      <span class="eyebrow">Legal</span>
+      <h2 style="font-size:2.6rem;">Mentions légales</h2>
+
+      <h2>Éditeur du site</h2>
+      <p>
+        Le site 7W est édité par <strong>mou$tique</strong>, particulier.<br>
+        Contact : via le <a href="#/contact">formulaire de contact</a> ou à cohandidriss1234@gmail.com.
+      </p>
+
+      <h2>Hébergement</h2>
+      <p>
+        Le site est hébergé par <strong>GitHub, Inc.</strong> via le service GitHub Pages.
+        Coordonnées de l'hébergeur disponibles sur
+        <a href="https://docs.github.com/en/site-policy" target="_blank" rel="noopener">docs.github.com/en/site-policy</a>.
+      </p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>
+        Les instrumentales, visuels et textes présents sur ce site sont la propriété de <strong>mou$tique</strong>,
+        sauf mention contraire. Toute reproduction, distribution ou exploitation commerciale sans autorisation
+        ou licence valide est interdite. Les instrumentales restent la propriété du Producteur tant qu'aucune
+        licence exclusive n'a été vendue.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ CGV ============ -->
+  <section class="view legal-page" id="view-cgv">
+    <div class="wrap" style="max-width:900px; padding-top:2.5rem;">
+      <span class="eyebrow">Legal</span>
+      <h2 style="font-size:2.6rem;">Conditions Générales de Vente</h2>
+      <h2>Objet</h2>
+      <p>Les présentes CGV encadrent la vente de licences d'utilisation des instrumentales ("beats") proposées sur le site 7W.</p>
+      <h2>Licences proposées</h2>
+      <ul>
+        <li><strong>MP3 Lease</strong> — usage non-exclusif, limité, fichier MP3, crédit obligatoire.</li>
+        <li><strong>WAV Lease</strong> — usage non-exclusif étendu, fichier WAV haute qualité.</li>
+        <li><strong>Trackout</strong> — pistes séparées, remix possible, usage non-exclusif.</li>
+        <li><strong>Exclusive</strong> — droits complets, le beat est retiré de la vente après achat.</li>
+      </ul>
+      <p>Le détail de ce que chaque licence autorise est précisé dans le contrat de licence remis à l'achat.</p>
+      <h2>Commande et paiement</h2>
+      <p>Toute commande se fait actuellement par contact direct (formulaire du site, email ou réseaux sociaux) — aucun paiement automatisé n'est intégré au site.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONFIDENTIALITE ============ -->
+  <section class="view legal-page" id="view-confidentialite">
+    <div class="wrap" style="max-width:900px; padding-top:2.5rem;">
+      <span class="eyebrow">Legal</span>
+      <h2 style="font-size:2.6rem;">Politique de confidentialité</h2>
+      <h2>Données collectées</h2>
+      <p>Le formulaire de contact collecte ton nom, ton email et le contenu de ton message. Ces données sont utilisées uniquement pour te répondre et ne sont ni revendues ni transmises à des tiers.</p>
+      <h2>Cookies</h2>
+      <p>Ce site n'utilise pas de cookies de suivi publicitaire.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <nav>
+      <a href="#/mentions-legales">Mentions légales</a>
+      <a href="#/cgv">CGV</a>
+      <a href="#/confidentialite">Confidentialité</a>
+    </nav>
+    <span class="cred mono">© 7W — Tous droits réservés</span>
+  </div>
+</footer>
+
+<div class="player-bar">
+  <div class="player-cover"></div>
+  <div class="player-info">
+    <div class="t">—</div>
+    <div class="s">—</div>
+  </div>
+  <div class="player-progress"><div class="fill"></div></div>
+  <div class="player-controls">
+    <button class="play-toggle" aria-label="Lecture/Pause">▶</button>
+  </div>
+</div>
+<div id="yt-player-mount"></div>
+
+<div class="modal-backdrop" id="beat-modal">
+  <div class="modal">
+    <button class="modal-close" aria-label="Fermer">×</button>
+    <span class="eyebrow" id="modal-sub"></span>
+    <h3 id="modal-title"></h3>
+    <div class="license-grid" id="modal-licenses"></div>
+    <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+      <button class="btn btn-fill" id="modal-play">Écouter</button>
+      <a class="btn btn-ghost" id="modal-contact">Contacter pour acheter</a>
+    </div>
+  </div>
+</div>
+
+<script src="js/beats-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
